@@ -259,20 +259,24 @@ $ wc -l *.tsv | sort -n | head -n 1
     5375 2014-02-02_JA-britain.tsv
 ```
 
-Now, let's change the scenario: instead of the number of lines in the files, which files contain the most *words*? Fill in the blanks below with the appropriate flags and commands so that the command pipeline will return the 10 files ordered from the lowest to highest word count. Check the manual for the `wc` command (either using `man wc` or `wc --help`) to see if you can find out what flag to use to print out the number of words (but not the number of lines and bytes). Fill in the blanks below to count the words for each file, put them into order, and then make an output of the 10 files with the most words (Hint: The sort command sorts in ascending order by default).
+The example directory contains three TSV files. Fill in the flags and commands
+to show their word counts, ordered from smallest to largest. Check `man wc`
+or `wc --help` to find the flag for counting words.
 
 ```bash
-wc __ *.tsv | sort __ | ____
+wc __ *.tsv | ____ -n 3 | sort __
 ```
 
 :::::::::::::::  solution
 
 ## Solution
 
-Here we use the `wc` command with the `-w` (word) flag on all `tsv` files, `sort` them (in ascending order), and then output the last 11 lines (10 files and the total) using the `tail` command with the `-n 11` flag.
+Use `wc -w` to count words. With multiple files, `wc` appends a total row
+after the three file rows. Keep the three file rows with `head -n 3` before
+sorting their counts numerically.
 
 ```bash
-wc -w *.tsv | sort -n | tail -n 11
+wc -w *.tsv | head -n 3 | sort -n
 ```
 
 :::::::::::::::::::::::::
