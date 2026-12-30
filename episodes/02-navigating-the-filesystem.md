@@ -30,6 +30,25 @@ Let's start by opening the shell. This likely results in seeing a black or white
 
 When working in the shell, you are always *somewhere* in the computer's file system, in some folder (directory). We will therefore start by finding out where we are by using the `pwd` command, which you can use whenever you are unsure about where you are. It stands for "print working directory" and the result of the command is printed to your standard output, which is the screen.
 
+:::::::::::::::::::::::::::::::::::::::::  callout
+
+## Graphical file explorers vs. the shell
+
+Navigating in the Unix shell works on the same files and folders as a graphical
+file explorer (such as Windows File Explorer or macOS Finder) --- you are just
+typing commands instead of clicking with a mouse:
+
+| Graphical file explorer (Explorer / Finder)  | Unix shell command |
+| -------------------------------------------- | ------------------ |
+| Folder                                       | Directory          |
+| Check the current folder in the address bar  | `pwd`              |
+| View the files and folders inside a folder   | `ls` (or `ls -lh`) |
+| Double-click a folder to open it             | `cd foldername`    |
+| Move up one level to the parent folder       | `cd ..`            |
+| Click **Home** to return to your home folder | `cd`               |
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
 Let's type `pwd` and press enter to execute the command (Note that the `$` sign is used to indicate a command to be typed on the command prompt,
 but we never type the `$` sign itself, just what follows after it.):
 

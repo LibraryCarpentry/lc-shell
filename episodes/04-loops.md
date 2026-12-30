@@ -24,13 +24,15 @@ exercises: 10
 
 We can use a **loop** to do that. Here's a simple example that creates a backup copy of four text files in turn.
 
-Let's first create those files:
+First, let's create a new subdirectory for these practice files so they stay separate from the lesson's `.txt` data files, move into it, and create four empty files:
 
-```
+```bash
+$ mkdir loop-practice
+$ cd loop-practice
 $ touch a.txt b.txt c.txt d.txt
 ```
 
-This will create four empty files with those names.
+This creates four empty files inside `loop-practice` without mixing them with the lesson's existing `.txt` files.
 
 Now we will use a loop to create a backup version of those files. First let's look at the general form of a loop:
 
@@ -97,6 +99,8 @@ We have called the variable in this loop `filename` in order to make its purpose
 :::::::::::::::::::::::::::::::::::::::  challenge
 
 ## For loop exercise
+
+First return to your `shell-lesson` directory (`cd ..`) so `*.txt` matches the lesson's non-empty `.txt` files (`33504-0.txt`, `829-0.txt`, and `pg514.txt`) rather than the empty practice files in `loop-practice`.
 
 Complete the blanks in the for loop below to print the name, first line, and last line of each text file in the current directory.
 
